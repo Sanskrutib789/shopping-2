@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Cart | Linked List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-content">
+        <h1>🛒 Smart Shopping Cart</h1>
+        <p>Efficient Linked List Data Structure</p>
+    </div>
+</header>
+
+<main class="layout">
+
+    <!-- Controls -->
+    <section class="panel">
+        <h2>Manage Cart</h2>
+
+        <div class="form-group">
+            <input id="name" type="text" placeholder="Item name">
+            <input id="price" type="number" placeholder="Price ₹">
+        </div>
+
+        <div class="actions">
+            <button onclick="addItem('head')" class="btn success">Insert at Head</button>
+            <button onclick="addItem('tail')" class="btn primary">Insert at Tail</button>
+        </div>
+
+        <div class="form-group">
+            <input id="removeId" type="number" placeholder="Remove by ID">
+            <button onclick="removeItem()" class="btn danger">Remove</button>
+        </div>
+
+        <div id="status" class="status">System Ready</div>
+    </section>
+
+    <!-- Cart Display -->
+    <section class="panel">
+        <div class="panel-header">
+            <h2>Cart Overview</h2>
+            <span id="badge" class="badge">0 Items</span>
+        </div>
+
+        <ul id="cartList" class="cart-list"></ul>
+
+        <div id="emptyState" class="empty">
+            Your cart is empty 🛒
+        </div>
+
+        <div class="summary">
+            <span>Total:</span>
+            <strong id="total">₹0</strong>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
